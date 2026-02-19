@@ -9,4 +9,6 @@ import com.example.demo.model.Customer;
 public interface CustomerReposatory extends JpaRepository<Customer, Integer> {
 	
 	Customer findByMob(String mob);
+	//ggggggghghg
+	//jjuuhjjhjhjj
 }

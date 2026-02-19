@@ -10,7 +10,7 @@ public interface CustomerService {
 	List<Customer> display();
 	
 	Customer delete(Integer id);
-	
+	//hjhgtyhhh
 	void update(Customer customer, Integer id);
 	
 	Customer search(Integer id);
